@@ -1,0 +1,111 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0f0f0f;
+    color: #f4f3f3
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 97%;
+    padding: 15px;
+    background: #111;
+    display: flex;
+    align-items: center;
+    justify-content: space-between
+}
+
+#nav-links {
+    display: flex;
+    gap: 15px;
+    list-style: none;
+    margin: 0 auto;
+    padding: 0
+}
+
+nav a {
+    color: inherit;
+    text-decoration: none
+}
+
+#Menu,
+#toggleModeDesktop {
+    background: #4bbcec;
+    border: 0;
+    padding: 5px 8px;
+    cursor: pointer
+}
+
+#Menu,
+.dark-mobile {
+    display: none
+}
+
+section {
+    padding: 70px 5%;
+    max-width: none;
+    margin-left: 10px;
+}
+
+
+h1,
+h2 {
+    color: #13aff1
+}
+
+form input,
+form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    background: inherit;
+    color: inherit;
+    border: 1px solid #1aabe9
+}
+
+body.light {
+    background: #fff;
+    color: #000
+}
+
+body.light nav {
+    background: #eeeeee
+}
+
+@media(max-width:768px) {
+
+    #Menu {
+        display: block
+    }
+
+    #nav-links {
+        display: none;
+        flex-direction: column;
+        position: fixed;
+        top: 60px;
+        width: 100%;
+        background: #1aabe9;
+        text-align: center
+    }
+
+    #nav-links.show {
+        display: flex
+    }
+
+    #toggleModeDesktop {
+        display: none
+    }
+
+    .dark-mobile {
+        display: block;
+        margin-top: 10px
+    }
+
+    .dark-mobile button {
+        width: 100%;
+        padding: 10px;
+        background: #38bdf8;
+        border: 0
+    }
+}
